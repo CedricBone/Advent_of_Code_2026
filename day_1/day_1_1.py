@@ -17,3 +17,10 @@ ID2 =  IDs[2][0]
 
 print(f"The three most common IDs are {ID0}, {ID1}, and {ID2}")
 print(f"They multiply to {ID0 * ID1 * ID2}")
+
+ID0 =  IDs[-1][0]
+ID1 =  IDs[-2][0]
+ID2 =  IDs[-3][0]
+
+print(f"The three least common IDs are {ID0}, {ID1}, and {ID2}")
+print(f"They multiply to {ID0 * ID1 * ID2}")
