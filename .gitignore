@@ -1,0 +1,13 @@
+# macOS metadata
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+.Spotlight-V100/
+.Trashes/
+.fseventsd/
+__MACOSX/
+
+# Python-generated files
+__pycache__/
+*.py[cod]
