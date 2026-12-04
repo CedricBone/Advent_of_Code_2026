@@ -20,6 +20,8 @@ The rearranged program caused the robot to travel 6397 units
 
 There are 277 squares in the map.
 
+There are 1103 afforestation protocols squares in the map.
+
 ## Reference Material:
 
 - https://www.w3schools.com/python/
