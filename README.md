@@ -18,6 +18,8 @@ The rearranged program caused the robot to travel 6397 units
 
 ## Day 3
 
+There are 277 squares in the map.
+
 ## Reference Material:
 
 - https://www.w3schools.com/python/
